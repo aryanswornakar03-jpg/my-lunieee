@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7dce8">
+<title>Happy Birthday, Luniee! ♡</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+  *{box-sizing:border-box}
+  :root{--pink:#f3b9cf;--rose:#c66c91;--ink:#553d4a;--cream:#fffaf7}
+  body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff4f7 0%,#fbe2ec 48%,#eee6ff 100%);overflow-x:hidden}
+  .glow{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(65px);opacity:.35;pointer-events:none}
+  .g1{background:#ffb7d0;top:-120px;left:-100px}.g2{background:#cbbcff;right:-120px;bottom:-130px}
+  .sparkle{position:fixed;pointer-events:none;opacity:.55;animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{50%{opacity:.15;transform:scale(.7) rotate(20deg)}}
+  main{position:relative;width:min(760px,92%);margin:42px auto 55px}
+  .top{text-align:center;margin-bottom:20px}
+  .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#a66a86;font-weight:700}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.05;margin:12px 0;color:#a94f78}
+  .subtitle{font-size:1rem;color:#866879}
+  .card{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);border-radius:30px;padding:clamp(22px,5vw,48px);box-shadow:0 22px 70px rgba(132,82,111,.14);backdrop-filter:blur(12px)}
+  .cake{font-size:4.2rem;text-align:center;margin:0 0 10px;filter:drop-shadow(0 8px 8px #e8b3c8)}
+  .intro{text-align:center;font-family:'Playfair Display',serif;font-size:1.55rem;color:#a94f78;margin:0 0 12px}
+  .center{text-align:center;line-height:1.8;color:#795e6d;max-width:540px;margin:0 auto}
+  .btn{display:block;margin:28px auto 0;border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(110deg,#d77fa4,#b77bd0);color:white;font:700 1rem 'DM Sans',sans-serif;box-shadow:0 10px 24px #d9a0bf66;cursor:pointer;transition:.2s}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px #d9a0bf88}
+  .letter{display:none;margin-top:28px;padding-top:26px;border-top:1px dashed #e8b6cb;animation:appear .7s ease}
+  .letter.show{display:block}
+  @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .letter h2{text-align:center;font:600 1.8rem 'Playfair Display',serif;color:#a94f78;margin:0 0 20px}
+  .letter p{font-size:1rem;line-height:1.95;color:#705565;margin:0 0 15px}
+  .sign{text-align:right!important;font-family:'Playfair Display',serif;font-size:1.3rem!important;color:#b15f86!important;margin-top:24px!important}
+  .wish{margin:26px auto 0;text-align:center;background:#fff1f6;border-radius:20px;padding:18px;color:#a45d7c;font-weight:600;line-height:1.7}
+  footer{text-align:center;color:#a47b91;font-size:.8rem;margin:22px 0}
+  .heart{display:inline-block;color:#d4779e;animation:beat 1.2s infinite}
+  @keyframes beat{50%{transform:scale(1.25)}}
+  .confetti{position:fixed;top:-20px;width:9px;height:13px;pointer-events:none;z-index:5;animation:fall 3.5s linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+  @media(max-width:480px){main{margin-top:28px}.card{border-radius:24px}.cake{font-size:3.5rem}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main>
+  <header class="top">
+    <div class="eyebrow">a little something made with love</div>
+    <h1>Happy Birthday,<br>Luniee! ♡</h1>
+    <div class="subtitle">Today, the universe gets to celebrate you ✨</div>
+  </header>
+  <section class="card">
+    <div class="cake">🎂</div>
+    <p class="intro">To my lovely Luniee,</p>
+    <p class="center">I made a tiny corner of the internet just for you. Take a little breath, make a wish, and open your birthday surprise. You deserve all the sweetness in the world. 🌷</p>
+    <button class="btn" id="openBtn" onclick="openLetter()">Open your birthday letter 💌</button>
+    <div class="letter" id="letter">
+      <h2>A letter for you, birthday girl</h2>
+      <p>Happiest birthdayyyy, my Luniee! 🥹💗</p>
+      <p>I hope today reminds you of just how precious you are. May your day be filled with the kind of happiness that makes your cheeks hurt from smiling, little surprises that warm your heart, and people who make you feel loved and appreciated.</p>
+      <p>I hope this new chapter brings you peaceful mornings, exciting adventures, beautiful memories, endless reasons to laugh, and the courage to chase every dream tucked inside your heart. Even on the days that don't go perfectly, I hope you never forget how wonderful you are and how much light you bring into the world simply by being yourself.</p>
+      <p>Keep being your adorable, lovely self, Luniee. Never let the world make you feel ordinary when there's so much magic in you. If I could wrap up all the good things this world has to offer and give them to you today, I honestly would. You deserve that and so much more. 🎀</p>
+      <p>So here's to another year of you — growing, glowing, giggling, achieving, and collecting moments worth keeping forever. Make a big wish, birthday girl. I’m cheering for you always! 💕</p>
+      <p class="sign">With lots of love,<br>someone who thinks you're special <span class="heart">♥</span></p>
+      <div class="wish">🌙 Your birthday wish: May everything beautiful find its way to you, and may your heart always have a reason to smile. 🌸</div>
+    </div>
+  </section>
+  <footer>Made especially for Luniee · with <span class="heart">♥</span> and a little bit of magic</footer>
+</main>
+<script>
+  const symbols=['✦','♡','✧','⋆','✿'];
+  for(let i=0;i<22;i++){
+    const s=document.createElement('span');s.className='sparkle';s.textContent=symbols[i%symbols.length];
+    s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';
+    s.style.fontSize=(12+Math.random()*18)+'px';s.style.animationDelay=(Math.random()*3)+'s';document.body.appendChild(s);
+  }
+  function openLetter(){
+    document.getElementById('letter').classList.add('show');
+    document.getElementById('openBtn').textContent='Your letter is open! 💗';
+    document.getElementById('openBtn').disabled=true;
+    for(let i=0;i<85;i++){
+      const c=document.createElement('i');c.className='confetti';
+      c.style.left=Math.random()*100+'vw';
+      c.style.background=['#f3a8c5','#c7a8ed','#f8d98c','#a8d8c5','#fff'][i%5];
+      c.style.animationDuration=(2.5+Math.random()*2)+'s';
+      c.style.animationDelay=(Math.random()*.7)+'s';
+      document.body.appendChild(c);setTimeout(()=>c.remove(),5000);
+    }
+    document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+</script>
+</body>
+</html>
