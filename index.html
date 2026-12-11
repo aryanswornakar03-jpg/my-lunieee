@@ -3,90 +3,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f7dce8">
-<title>Happy Birthday, Luniee! ♡</title>
+<title>A Little Birthday Surprise for Luniee</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
-  *{box-sizing:border-box}
-  :root{--pink:#f3b9cf;--rose:#c66c91;--ink:#553d4a;--cream:#fffaf7}
-  body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff4f7 0%,#fbe2ec 48%,#eee6ff 100%);overflow-x:hidden}
-  .glow{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(65px);opacity:.35;pointer-events:none}
-  .g1{background:#ffb7d0;top:-120px;left:-100px}.g2{background:#cbbcff;right:-120px;bottom:-130px}
-  .sparkle{position:fixed;pointer-events:none;opacity:.55;animation:twinkle 3s ease-in-out infinite}
-  @keyframes twinkle{50%{opacity:.15;transform:scale(.7) rotate(20deg)}}
-  main{position:relative;width:min(760px,92%);margin:42px auto 55px}
-  .top{text-align:center;margin-bottom:20px}
-  .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#a66a86;font-weight:700}
-  h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.05;margin:12px 0;color:#a94f78}
-  .subtitle{font-size:1rem;color:#866879}
-  .card{background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);border-radius:30px;padding:clamp(22px,5vw,48px);box-shadow:0 22px 70px rgba(132,82,111,.14);backdrop-filter:blur(12px)}
-  .cake{font-size:4.2rem;text-align:center;margin:0 0 10px;filter:drop-shadow(0 8px 8px #e8b3c8)}
-  .intro{text-align:center;font-family:'Playfair Display',serif;font-size:1.55rem;color:#a94f78;margin:0 0 12px}
-  .center{text-align:center;line-height:1.8;color:#795e6d;max-width:540px;margin:0 auto}
-  .btn{display:block;margin:28px auto 0;border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(110deg,#d77fa4,#b77bd0);color:white;font:700 1rem 'DM Sans',sans-serif;box-shadow:0 10px 24px #d9a0bf66;cursor:pointer;transition:.2s}
-  .btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px #d9a0bf88}
-  .letter{display:none;margin-top:28px;padding-top:26px;border-top:1px dashed #e8b6cb;animation:appear .7s ease}
-  .letter.show{display:block}
-  @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-  .letter h2{text-align:center;font:600 1.8rem 'Playfair Display',serif;color:#a94f78;margin:0 0 20px}
-  .letter p{font-size:1rem;line-height:1.95;color:#705565;margin:0 0 15px}
-  .sign{text-align:right!important;font-family:'Playfair Display',serif;font-size:1.3rem!important;color:#b15f86!important;margin-top:24px!important}
-  .wish{margin:26px auto 0;text-align:center;background:#fff1f6;border-radius:20px;padding:18px;color:#a45d7c;font-weight:600;line-height:1.7}
-  footer{text-align:center;color:#a47b91;font-size:.8rem;margin:22px 0}
-  .heart{display:inline-block;color:#d4779e;animation:beat 1.2s infinite}
-  @keyframes beat{50%{transform:scale(1.25)}}
-  .confetti{position:fixed;top:-20px;width:9px;height:13px;pointer-events:none;z-index:5;animation:fall 3.5s linear forwards}
-  @keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
-  @media(max-width:480px){main{margin-top:28px}.card{border-radius:24px}.cake{font-size:3.5rem}}
+  :root { --rose:#e88da9; --ink:#65465a; --cream:#fff8fb; --pink:#ffe3ed; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; overflow-x:hidden; display:grid; place-items:center;
+    padding:28px 16px; color:var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    background: radial-gradient(circle at 15% 15%, #fff 0 2px, transparent 3px),
+                radial-gradient(circle at 85% 28%, #fff 0 2px, transparent 3px),
+                linear-gradient(145deg,#fff2f7,#fce4ef 48%,#f7eaff);
+    background-size:120px 120px,160px 160px,auto;
+  }
+  .sparkle { position:fixed; color:#fff; opacity:.8; animation:twinkle 3s infinite ease-in-out; pointer-events:none; }
+  .s1{top:8%;left:9%;font-size:22px}.s2{top:18%;right:12%;font-size:17px;animation-delay:1s}
+  .s3{bottom:12%;left:15%;font-size:20px;animation-delay:1.6s}.s4{bottom:18%;right:10%;font-size:25px;animation-delay:.5s}
+  @keyframes twinkle { 0%,100%{transform:scale(.8);opacity:.45}50%{transform:scale(1.2);opacity:1} }
+  .card {
+    width:min(100%,680px); position:relative; padding:clamp(26px,6vw,54px);
+    border:1px solid rgba(232,141,169,.35); border-radius:28px;
+    background:rgba(255,255,255,.82); box-shadow:0 22px 70px rgba(170,104,139,.17);
+    text-align:center; backdrop-filter:blur(8px);
+  }
+  .eyebrow { letter-spacing:.22em; text-transform:uppercase; font:11px Arial,sans-serif; color:#c27c99; }
+  h1 { font-size:clamp(34px,8vw,54px); line-height:1.08; margin:14px 0 8px; color:#b96788; font-weight:normal; }
+  .subtitle { font-size:17px; color:#9b7186; font-style:italic; margin:0 0 25px; }
+  .flower { font-size:30px; margin:10px 0 18px; }
+  .envelope-wrap { margin:24px auto 12px; width:180px; height:126px; position:relative; }
+  .envelope { position:absolute; inset:18px 0 0; height:108px; border-radius:8px; background:#f4b8cd; box-shadow:0 9px 18px #d99ab64a; }
+  .envelope:before { content:""; position:absolute; inset:0; background:#f8cddd; clip-path:polygon(0 0,50% 58%,100% 0); border-radius:8px 8px 0 0; }
+  .envelope:after { content:""; position:absolute; inset:0; background:#f0a9c2; clip-path:polygon(0 100%,50% 48%,100% 100%); border-radius:0 0 8px 8px; }
+  .seal { position:absolute; z-index:2; top:54px; left:calc(50% - 17px); width:34px;height:34px;border-radius:50%;background:#fff0f5;display:grid;place-items:center;color:#ce7296;font-size:18px; }
+  button { border:0; border-radius:999px; padding:14px 25px; margin-top:18px; cursor:pointer; color:white; background:linear-gradient(110deg,#d77f9f,#ba83c9); font: bold 14px Arial,sans-serif; letter-spacing:.04em; box-shadow:0 8px 20px #c47e9c55; transition:transform .2s,box-shadow .2s; }
+  button:hover { transform:translateY(-2px); box-shadow:0 11px 24px #c47e9c77; }
+  .letter { display:none; text-align:left; margin:28px auto 0; padding:clamp(20px,4vw,32px); max-width:560px; border-radius:18px; background:#fff9fc; border:1px solid #f5dce7; animation:rise .8s ease both; }
+  .letter.show { display:block; }
+  @keyframes rise { from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)} }
+  .letter h2 { text-align:center; color:#bb6d8e; font-size:27px; font-weight:normal; margin:0 0 22px; }
+  .letter p { font-size:17px; line-height:1.85; margin:0 0 16px; }
+  .sign { text-align:right; color:#b76d8c; font-style:italic; margin-top:24px!important; }
+  .tiny { font:12px Arial,sans-serif; color:#b18b9d; margin-top:26px; }
+  .heart { display:inline-block; color:#df8eaa; animation:beat 1.4s infinite; }
+  @keyframes beat { 50%{transform:scale(1.22)} }
+  @media(max-width:420px){.card{padding:26px 19px}.letter p{font-size:16px}}
 </style>
 </head>
 <body>
-<div class="glow g1"></div><div class="glow g2"></div>
-<main>
-  <header class="top">
-    <div class="eyebrow">a little something made with love</div>
-    <h1>Happy Birthday,<br>Luniee! ♡</h1>
-    <div class="subtitle">Today, the universe gets to celebrate you ✨</div>
-  </header>
-  <section class="card">
-    <div class="cake">🎂</div>
-    <p class="intro">To my lovely Luniee,</p>
-    <p class="center">I made a tiny corner of the internet just for you. Take a little breath, make a wish, and open your birthday surprise. You deserve all the sweetness in the world. 🌷</p>
-    <button class="btn" id="openBtn" onclick="openLetter()">Open your birthday letter 💌</button>
-    <div class="letter" id="letter">
-      <h2>A letter for you, birthday girl</h2>
-      <p>Happiest birthdayyyy, my Luniee! 🥹💗</p>
-      <p>I hope today reminds you of just how precious you are. May your day be filled with the kind of happiness that makes your cheeks hurt from smiling, little surprises that warm your heart, and people who make you feel loved and appreciated.</p>
-      <p>I hope this new chapter brings you peaceful mornings, exciting adventures, beautiful memories, endless reasons to laugh, and the courage to chase every dream tucked inside your heart. Even on the days that don't go perfectly, I hope you never forget how wonderful you are and how much light you bring into the world simply by being yourself.</p>
-      <p>Keep being your adorable, lovely self, Luniee. Never let the world make you feel ordinary when there's so much magic in you. If I could wrap up all the good things this world has to offer and give them to you today, I honestly would. You deserve that and so much more. 🎀</p>
-      <p>So here's to another year of you — growing, glowing, giggling, achieving, and collecting moments worth keeping forever. Make a big wish, birthday girl. I’m cheering for you always! 💕</p>
-      <p class="sign">With lots of love,<br>someone who thinks you're special <span class="heart">♥</span></p>
-      <div class="wish">🌙 Your birthday wish: May everything beautiful find its way to you, and may your heart always have a reason to smile. 🌸</div>
-    </div>
+<div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div><div class="sparkle s4">✧</div>
+<main class="card">
+  <div class="eyebrow">a little something, just for you</div>
+  <div class="flower">🌷 ✨ 🌷</div>
+  <h1>Happy Birthday,<br>Luniee!</h1>
+  <p class="subtitle">A tiny corner of the universe made a little brighter by you.</p>
+  <div class="envelope-wrap" aria-hidden="true"><div class="envelope"></div><div class="seal">♥</div></div>
+  <p style="font-style:italic;color:#a27a8e">There's a little birthday note waiting inside...</p>
+  <button id="openBtn" type="button" onclick="openLetter()">Open your little letter 💌</button>
+  <section class="letter" id="letter">
+    <h2>For the birthday girl ♡</h2>
+    <p>Dear Luniee,</p>
+    <p>Today is all about you, and I hope the world gives you a thousand little reasons to smile. I hope your day feels as soft as a warm hug, as pretty as a sky full of stars, and as sweet as your favourite little things.</p>
+    <p>I just want you to know that you are someone worth celebrating—not only today, but on all the ordinary days too. Your presence has a lovely way of making moments feel a little brighter, and I hope you never forget how special that is.</p>
+    <p>May this new chapter bring you gentle mornings, unexpected happiness, beautiful memories, and people who remind you how much you matter. Keep being your wonderful self, keep chasing the things that make your eyes sparkle, and never stop believing that lovely things are waiting for you.</p>
+    <p>And if today gets busy or the wishes start to blur together, I hope you remember this one: somewhere, someone is genuinely wishing you the happiest birthday and smiling just because you exist. 🤍</p>
+    <p>Have the sweetest birthday, Luniee. You deserve all the love, laughter, flowers, and magic this world can offer.</p>
+    <p class="sign">With a little extra fondness,<br>Someone who thinks you're lovely <span class="heart">♥</span></p>
   </section>
-  <footer>Made especially for Luniee · with <span class="heart">♥</span> and a little bit of magic</footer>
+  <div class="tiny">made with a little sparkle & a lot of birthday wishes ✨</div>
 </main>
 <script>
-  const symbols=['✦','♡','✧','⋆','✿'];
-  for(let i=0;i<22;i++){
-    const s=document.createElement('span');s.className='sparkle';s.textContent=symbols[i%symbols.length];
-    s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';
-    s.style.fontSize=(12+Math.random()*18)+'px';s.style.animationDelay=(Math.random()*3)+'s';document.body.appendChild(s);
-  }
-  function openLetter(){
-    document.getElementById('letter').classList.add('show');
-    document.getElementById('openBtn').textContent='Your letter is open! 💗';
-    document.getElementById('openBtn').disabled=true;
-    for(let i=0;i<85;i++){
-      const c=document.createElement('i');c.className='confetti';
-      c.style.left=Math.random()*100+'vw';
-      c.style.background=['#f3a8c5','#c7a8ed','#f8d98c','#a8d8c5','#fff'][i%5];
-      c.style.animationDuration=(2.5+Math.random()*2)+'s';
-      c.style.animationDelay=(Math.random()*.7)+'s';
-      document.body.appendChild(c);setTimeout(()=>c.remove(),5000);
-    }
-    document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'nearest'});
-  }
+function openLetter() {
+  const letter = document.getElementById('letter');
+  letter.classList.add('show');
+  document.getElementById('openBtn').textContent = 'A little note, just for you ♡';
+  document.getElementById('openBtn').disabled = true;
+  letter.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
 </script>
 </body>
 </html>
